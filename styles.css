@@ -1,0 +1,92 @@
+
+
+
+/* when header is fixed, avoid content being hidden under it */
+body {
+    padding-top: 100px;
+    /* adjust to header height (e.g. 80-120px) */
+}
+
+/* optional: ensure full-width and stacking (Bootstrap fixed-top already does this) */
+.navSection.fixed-top {
+    width: 100%;
+    z-index: 1030;
+}
+.navSection{
+    background-color: skyblue;
+}
+.hero-section {
+    position: relative;
+    overflow: visible;
+    background-image: url("./index-images/index-coverphoto.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 60vh;
+    padding: 4rem 0;
+    padding: 4rem 0 0;
+    
+}
+.hero-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+    /* darken image; change alpha (0.2-0.6) as needed */
+    z-index: 1;
+    pointer-events: none;
+}
+
+.hero-section .container,
+.hero-section .row {
+    position: relative;
+    z-index: 2;
+    /* put text above the overlay */
+}
+/* make hero paragraph white and bold */
+.hero-section .lead {
+    color:white;
+    font-weight: 700;
+}
+.secondSec{
+    background-color: aquamarine;
+}
+.thirdSection{
+    background-color:#082567;
+    color: white;
+}
+.icon-square {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 0.75rem;
+    background-color: white;
+}
+.pricing-section-bg{
+    background-color: #B9D9EB;
+}
+.basic-plan{
+    background-color: #F0F8FF;
+    color: black;
+    font-weight:500;
+}
+.premium-plan{
+    background-color: #5072A7;
+    color: white;
+    font-weight: 500;
+}
+.security-heading{
+    font-size:large;
+    color:azure;
+}
+.election-security{
+    background-color: #003153;
+}
+.election-security-paragraph{
+    color: white;
+}
+.footer-section{
+    background-color:#F0F8FF;
+    font-style: italic;
+    font-size: medium;
+    font-f;
+}

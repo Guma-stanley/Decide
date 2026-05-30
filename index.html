@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>decide | Blockchain-based e-voting system</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <!--Header-section-->
+    <section>
+      <header class="p-3 navSection fixed-top">
+        <div class="container">
+          <div
+            class="d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start"
+          >
+            <a
+              href="./index.html"
+              class="d-flex align-items-center mb-2 mb-lg-0 text-white text-decoration-none"
+            >
+              <img
+                src="./index-images/Decide Logo-3.svg"
+                alt="decide logo"
+                width="90"
+                height="82"
+                class="bi me-2"
+              />
+            </a>
+            <ul
+              class="nav col-12 col-lg-auto me-lg-auto mb-2 justify-content-center mb-md-0"
+            >
+              <li>
+                <a
+                  href="./public-folder/products.html"
+                  class="nav-link px-2 text-dark"
+                  >Products</a
+                >
+              </li>
+              <li>
+                <a
+                  href="./public-folder/pricing.html"
+                  class="nav-link px-2 text-dark"
+                  >Pricing</a
+                >
+              </li>
+              <li>
+                <a
+                  href="./public-folder/about.html"
+                  class="nav-link px-2 text-dark"
+                  >About Us</a
+                >
+              </li>
+              <li>
+                <a
+                  href="./public-folder/contact.html"
+                  class="nav-link px-2 text-dark"
+                  >Contact Us</a
+                >
+              </li>
+              <li>
+                <a
+                  href="./public-folder/faqs.html"
+                  class="nav-link px-2 text-dark"
+                  >FAQs</a
+                >
+              </li>
+            </ul>
+            <form class="col-12 col-lg-auto mb-3 mb-lg-0 me-lg-3" role="search">
+              <input
+                type="search"
+                class="form-control form-control-dark text-bg-light"
+                placeholder="Search..."
+                aria-label="Search"
+              />
+            </form>
+            <div class="text-end">
+              <button
+                type="button"
+                class="btn btn-warning me-2"
+                data-bs-toggle="modal"
+                data-bs-target="#loginModal"
+              >
+                Login
+              </button>
+            </div>
+          </div>
+        </div>
+      </header>
+    </section>
+
+    <!-- Login Modal -->
+    <div
+      class="modal fade"
+      id="loginModal"
+      tabindex="-1"
+      aria-labelledby="loginModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="loginModalLabel">Login</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <form
+            method="POST"
+            action="./login.php"
+            class="needs-validation"
+            novalidate
+          >
+            <div class="modal-body">
+              <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  class="form-control"
+                  required
+                />
+                <div class="invalid-feedback">Please enter a valid email.</div>
+              </div>
+              <div class="mb-3">
+                <label for="password" class="form-label">Password</label>
+                <input
+                  id="password"
+                  name="password"
+                  type="password"
+                  class="form-control"
+                  required
+                />
+                <div class="invalid-feedback">Please enter your password.</div>
+              </div>
+              <div class="mb-2">
+                <a href="#" class="small">Lost Password?</a>
+              </div>
+            </div>
+            <div class="modal-footer">
+              <button type="submit" class="btn btn-primary">LOGIN NOW</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+    <!--hero section-->
+    <section class="hero-section">
+      <div class="container col-xxl-8 px-4 pt-5">
+        <div class="row flex-lg-row-reverse align-items-center g-5 pt-5">
+          <div class="col-10 col-sm-8 col-lg-6 align-self-end">
+            <img
+              src="./index-images/index-phone.png"
+              class="d-block mx-lg-auto img-fluid"
+              alt="Bootstrap Themes"
+              width="900"
+              height="700"
+              loading="lazy"
+            />
+          </div>
+          <div class="col-lg-6">
+            <h1 class="display-5 fw-bold text-white lh-1 mb-3">
+              Take Charge of Your Vote
+            </h1>
+            <p class="lead">
+              Blockchain-based e-voting system you can trust!<br />
+              Trusted by Fortune 10 companies and small organizations for more
+              than 2 years.
+            </p>
+            <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+              <button type="button" class="btn btn-light btn-lg px-4 me-md-2">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  fill="currentColor"
+                  class="bi bi-apple mb-1"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    d="M11.182.008C11.148-.03 9.923.023 8.857 1.18c-1.066 1.156-.902 2.482-.878 2.516.024.034 1.52.087 2.475-1.258.955-1.345.762-2.391.728-2.43Zm3.314 11.733c-.048-.096-2.325-1.234-2.113-3.422.212-2.189 1.675-2.789 1.698-2.854.023-.065-.597-.79-1.254-1.157a3.692 3.692 0 0 0-1.563-.434c-.108-.003-.483-.095-1.254.116-.508.139-1.653.589-1.968.607-.316.018-1.256-.522-2.267-.665-.647-.125-1.333.131-1.824.328-.49.196-1.422.754-2.074 2.237-.652 1.482-.311 3.83-.067 4.56.244.729.625 1.924 1.273 2.796.576.984 1.34 1.667 1.659 1.899.319.232 1.219.386 1.843.067.502-.308 1.408-.485 1.766-.472.357.013 1.061.154 1.782.539.571.197 1.111.115 1.652-.105.541-.221 1.324-1.059 2.238-2.758.347-.79.505-1.217.473-1.282Z"
+                  />
+                  <path
+                    d="M11.182.008C11.148-.03 9.923.023 8.857 1.18c-1.066 1.156-.902 2.482-.878 2.516.024.034 1.52.087 2.475-1.258.955-1.345.762-2.391.728-2.43Zm3.314 11.733c-.048-.096-2.325-1.234-2.113-3.422.212-2.189 1.675-2.789 1.698-2.854.023-.065-.597-.79-1.254-1.157a3.692 3.692 0 0 0-1.563-.434c-.108-.003-.483-.095-1.254.116-.508.139-1.653.589-1.968.607-.316.018-1.256-.522-2.267-.665-.647-.125-1.333.131-1.824.328-.49.196-1.422.754-2.074 2.237-.652 1.482-.311 3.83-.067 4.56.244.729.625 1.924 1.273 2.796.576.984 1.34 1.667 1.659 1.899.319.232 1.219.386 1.843.067.502-.308 1.408-.485 1.766-.472.357.013 1.061.154 1.782.539.571.197 1.111.115 1.652-.105.541-.221 1.324-1.059 2.238-2.758.347-.79.505-1.217.473-1.282Z"
+                  />
+                </svg>
+                Download
+              </button>
+              <button type="button" class="btn btn-outline-light btn-lg px-4">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  fill="currentColor"
+                  class="bi bi-google-play mb-1"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    d="M14.222 9.374c1.037-.61 1.037-2.137 0-2.748L11.528 5.04 8.32 8l3.207 2.96 2.694-1.586Zm-3.595 2.116L7.583 8.68 1.03 14.73c.201 1.029 1.36 1.61 2.303 1.055l7.294-4.295ZM1 13.396V2.603L6.846 8 1 13.396ZM1.03 1.27l6.553 6.05 3.044-2.81L3.333.215C2.39-.341 1.231.24 1.03 1.27Z"
+                  />
+                </svg>
+                Download
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--another hero 2 section-->
+    <section>
+      <div class="container">
+        <div class="px-4 py-5 my-5">
+          <h2 class="display-5 fw-bold text-body-emphasis">
+            Make your decision-making process modern, secure, and effective.
+          </h2>
+          <p class="lead mb-4">
+            Upgrade from manually counting ballots to an online election system
+            without sacrificing the integrity of your vote.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!--hero-3-section-->
+    <section class="thirdSection">
+      <div class="container px-4 py-5" id="featured-3">
+        <h2 class="pb-2 text-center fs-1">
+          An online voting system with all your needs at the forefront
+        </h2>
+        <div class="row g-4 py-5 row-cols-1 row-cols-lg-3">
+          <div class="feature col">
+            <div
+              class="icon-square d-inline-flex align-items-center justify-content-center text-bg-light bg-gradient fs-2 mb-3"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                height="30"
+                fill="currentColor"
+                class="bi bi-check2-circle"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  d="M2.5 8a5.5 5.5 0 0 1 8.25-4.764.5.5 0 0 0 .5-.866A6.5 6.5 0 1 0 14.5 8a.5.5 0 0 0-1 0 5.5 5.5 0 1 1-11 0z"
+                />
+                <path
+                  d="M15.354 3.354a.5.5 0 0 0-.708-.708L8 9.293 5.354 6.646a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0l7-7z"
+                />
+              </svg>
+            </div>
+            <h3 class="fs-2 text-white">A reliable online voting tool.</h3>
+            <p>
+              Run online elections for an important event or manage consistent,
+              recurring votes.
+            </p>
+          </div>
+          <div class="feature col">
+            <div
+              class="icon-square d-inline-flex align-items-center justify-content-center text-bg-light bg-gradient fs-2 mb-3"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                height="30"
+                fill="currentColor"
+                class="bi bi-lock-fill"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M8 0a4 4 0 0 1 4 4v2.05a2.5 2.5 0 0 1 2 2.45v5a2.5 2.5 0 0 1-2.5 2.5h-7A2.5 2.5 0 0 1 2 13.5v-5a2.5 2.5 0 0 1 2-2.45V4a4 4 0 0 1 4-4m0 1a3 3 0 0 0-3 3v2h6V4a3 3 0 0 0-3-3"
+                />
+              </svg>
+            </div>
+            <h3 class="fs-2 text-white">Key electronic voting features.</h3>
+            <p>
+              Stay protected against double voting and other forms of vote
+              manipulation. Get results instantly and dive deeper into voter
+              analytics.
+            </p>
+          </div>
+          <div class="feature col">
+            <div
+              class="icon-square d-inline-flex align-items-center justify-content-center text-bg-light bg-gradient fs-2 mb-3"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                height="30"
+                fill="currentColor"
+                class="bi bi-globe"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m7.5-6.923c-.67.204-1.335.82-1.887 1.855A8 8 0 0 0 5.145 4H7.5zM4.09 4a9.3 9.3 0 0 1 .64-1.539 7 7 0 0 1 .597-.933A7.03 7.03 0 0 0 2.255 4zm-.582 3.5c.03-.877.138-1.718.312-2.5H1.674a7 7 0 0 0-.656 2.5zM4.847 5a12.5 12.5 0 0 0-.338 2.5H7.5V5zM8.5 5v2.5h2.99a12.5 12.5 0 0 0-.337-2.5zM4.51 8.5a12.5 12.5 0 0 0 .337 2.5H7.5V8.5zm3.99 0V11h2.653c.187-.765.306-1.608.338-2.5zM5.145 12q.208.58.468 1.068c.552 1.035 1.218 1.65 1.887 1.855V12zm.182 2.472a7 7 0 0 1-.597-.933A9.3 9.3 0 0 1 4.09 12H2.255a7 7 0 0 0 3.072 2.472M3.82 11a13.7 13.7 0 0 1-.312-2.5h-2.49c.062.89.291 1.733.656 2.5zm6.853 3.472A7 7 0 0 0 13.745 12H11.91a9.3 9.3 0 0 1-.64 1.539 7 7 0 0 1-.597.933M8.5 12v2.923c.67-.204 1.335-.82 1.887-1.855q.26-.487.468-1.068zm3.68-1h2.146c.365-.767.594-1.61.656-2.5h-2.49a13.7 13.7 0 0 1-.312 2.5m2.802-3.5a7 7 0 0 0-.656-2.5H12.18c.174.782.282 1.623.312 2.5zM11.27 2.461c.247.464.462.98.64 1.539h1.835a7 7 0 0 0-3.072-2.472c.218.284.418.598.597.933M10.855 4a8 8 0 0 0-.468-1.068C9.835 1.897 9.17 1.282 8.5 1.077V4z"
+                />
+              </svg>
+            </div>
+            <h3 class="fs-2 text-white">Web app-based voting platform.</h3>
+            <p>Web app-based voting platform.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--pricing section-->
+    <section class="pricing-section-bg">
+      <div class="container">
+        <div class="pricing-header p-3 pb-md-4 mx-auto text-center">
+          <h2 class="display-4 fw-normal text-body-emphasis">
+            Our Virtual Software & Election Products
+          </h2>
+          <p class="fs-5 text-body-emphasis">
+            Find the right solutions for your organization.
+          </p>
+        </div>
+        <div
+          class="row justify-content-center row-cols-1 row-cols-md-3 mb-3 text-center"
+        >
+          <div class="col">
+            <div class="card mb-4 rounded-3 shadow-sm basic-plan">
+              <div class="card-header py-3">
+                <h4 class="my-0 fw-normal">Decide Basic Plan</h4>
+              </div>
+              <div class="card-body">
+                <h1 class="card-title pricing-card-title">
+                  0 UGX<small class="text-body-secondary fw-light">/mo</small>
+                </h1>
+                <ul class="list-unstyled mt-3 mb-4">
+                  <li>Unlimited, self administered ballots</li>
+                  <li>Simple Voter List Management</li>
+                  <li>Real time Results</li>
+                  <li>Email Support</li>
+                  <li>Anonymous voting options</li>
+                  <li>Limited to maximum 50 voters</li>
+                </ul>
+                <button
+                  type="button"
+                  class="w-100 btn btn-lg btn-outline-primary"
+                >
+                  Sign up for free
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card mb-4 rounded-3 shadow-sm premium-plan">
+              <div class="card-header py-3">
+                <h4 class="my-0 fw-normal">Decide Premium Plan</h4>
+              </div>
+              <div class="card-body">
+                <h2 class="card-title pricing-card-title">
+                  10M UGX<small class="text-body-secondary fw-light"
+                    >/Election</small
+                  >
+                </h2>
+                <ul class="list-unstyled mt-3 mb-4">
+                  <li>Unlimited, self administered ballots</li>
+                  <li>Simple Voter List Management</li>
+                  <li>Real time Results</li>
+                  <li>Email Support</li>
+                  <li>Anonymous voting options</li>
+                  <li>Umlimited number of voters</li>
+                  <li>Custom voting method calculations</li>
+                </ul>
+                <button type="button" class="w-100 btn btn-lg btn-primary">
+                  Get started
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--testimonial-->
+    <section>
+      <div class="container">
+        <div
+          id="carouselExampleIndicators"
+          class="carousel slide"
+          data-bs-ride="carousel"
+        >
+          <div class="carousel-indicators">
+            <button
+              type="button"
+              data-bs-target="#carouselExampleIndicators"
+              data-bs-slide-to="0"
+              class="active"
+              aria-current="true"
+              aria-label="Slide 1"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#carouselExampleIndicators"
+              data-bs-slide-to="1"
+              aria-label="Slide 2"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#carouselExampleIndicators"
+              data-bs-slide-to="2"
+              aria-label="Slide 3"
+            ></button>
+          </div>
+
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img
+                src="./index-images/carousel-1-guma.svg"
+                class="d-block w-100"
+                alt="stanley foundation"
+              />
+            </div>
+            <div class="carousel-item">
+              <img
+                src="./index-images/carousel-2-coca.svg"
+                class="d-block w-100"
+                alt="coca cola"
+              />
+            </div>
+            <div class="carousel-item">
+              <img
+                src="./index-images/carousel-guild.svg"
+                class="d-block w-100"
+                alt="guild"
+              />
+            </div>
+          </div>
+
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!--election security-->
+    <section class="election-security">
+      <div class="container col-xxl-8 px-4 py-5">
+        <div class="row flex-lg-row-reverse align-items-center g-5 py-5">
+          <div class="col-10 col-sm-8 col-lg-6">
+            <img
+              src="./index-images/security.png"
+              class="d-block mx-lg-auto img-fluid"
+              alt="Bootstrap Themes"
+              width="700"
+              height="500"
+              loading="lazy"
+            />
+          </div>
+          <div class="col-lg-6">
+            <h2 class="display-5 fw-bold text-white lh-1 mb-3">
+              Election security you can rely on
+            </h2>
+            <h3 class="security-heading">
+              Our online election security measures protect you, your data, and
+              your organization against risk.
+            </h3>
+            <div class="mx-3 mx-lg-5 election-security-paragraph">
+              <ul>
+                <li>
+                  Safeguard organizational data. Our cybersecurity measures
+                  protect your data.
+                </li>
+                <li>
+                  Eliminate the risk of double voting and voter fraud. Closed
+                  voting events enable trustworthy decision-making.
+                </li>
+                <li>
+                  Vote integrity. Our robust auditing tools let you demonstrate
+                  an accountable voting process.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--footer-->
+    <section class="footer-section">
+      <div class="container">
+        <footer class="py-5">
+          <div class="row">
+            <div class="col-6 col-md-2 mb-3">
+              <h5>Quick Links</h5>
+              <ul class="nav flex-column">
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link p-0 text-body-secondary"
+                    >Privacy Policy</a
+                  >
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link p-0 text-body-secondary"
+                    >Terms & Conditions</a
+                  >
+                </li>
+                <li class="nav-item mb-2">
+                  <a
+                    href="./public-folder/faqs.html"
+                    class="nav-link p-0 text-body-secondary"
+                    >FAQs</a
+                  >
+                </li>
+                <li class="nav-item mb-2">
+                  <a
+                    href="./index.html"
+                    class="nav-link p-0 text-body-secondary"
+                    >Home</a
+                  >
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link p-0 text-body-secondary"
+                    >Contact</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <div class="col-6 col-md-2 mb-3">
+              <h5>Site map</h5>
+              <ul class="nav flex-column">
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link p-0 text-body-secondary"
+                    >About Us</a
+                  >
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link p-0 text-body-secondary"
+                    >Resources & Media</a
+                  >
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link p-0 text-body-secondary"
+                    >What we do</a
+                  >
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link p-0 text-body-secondary"
+                    >Videos</a
+                  >
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link p-0 text-body-secondary">News</a>
+                </li>
+              </ul>
+            </div>
+            <div class="col-6 col-md-2 mb-3">
+              <h5>Contact</h5>
+              <ul class="nav flex-column">
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link p-0 text-body-secondary"
+                    >contact@decide.gmail.com</a
+                  >
+                </li>
+                <li class="nav-item mb-2">
+                  <h5>DECIDE Inc.</h5>
+                </li>
+                <p>
+                  La Grande Mall <br />
+                  Mbarara High Street <br />
+                  Mbarara City - Uganda
+                </p>
+              </ul>
+            </div>
+            <div class="col-md-5 offset-md-1 mb-3">
+              <form>
+                <h5>Subscribe to our newsletter</h5>
+                <p>Monthly digest of what's new and exciting from us.</p>
+                <div class="d-flex flex-column flex-sm-row w-100 gap-2">
+                  <label for="newsletter1" class="visually-hidden"
+                    >Email address</label
+                  >
+                  <input
+                    id="newsletter1"
+                    type="email"
+                    class="form-control"
+                    placeholder="Email address"
+                  />
+                  <button class="btn btn-primary" type="button">
+                    Subscribe
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+          <div
+            class="d-flex flex-column flex-sm-row justify-content-between py-4 my-4 border-top"
+          >
+            <p>© 2025 Decide, Inc. All rights reserved.</p>
+            <ul class="list-unstyled d-flex">
+              <li class="ms-3">
+                <a class="link-body-emphasis" href="#" aria-label="Instagram"
+                  ><svg class="bi" width="24" height="24">
+                    <use xlink:href="#instagram"></use></svg
+                ></a>
+              </li>
+              <li class="ms-3">
+                <a class="link-body-emphasis" href="#" aria-label="Facebook"
+                  ><svg class="bi" width="24" height="24" aria-hidden="true">
+                    <use xlink:href="#facebook"></use></svg
+                ></a>
+              </li>
+            </ul>
+          </div>
+        </footer>
+      </div>
+    </section>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
